@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Proposal - Gaming Item Trading & Trust</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #0d121a;
+        color: #eee;
+        line-height: 1.7;
+    }
+    header{
+        background: #1b2533;
+        padding: 25px;
+        text-align: center;
+        border-bottom: 3px solid #3ba9ff;
+        box-shadow: 0 0 15px #3ba9ff75;
+    }
+    header h1{
+        margin: 0;
+        font-size: 35px;
+        color: #3ba9ff;
+    }
+    nav{
+        background: #10151d;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+        border-bottom: 2px solid #2c3950;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+    }
+    nav a{
+        text-decoration: none;
+        background: #18212e;
+        padding: 8px 15px;
+        border-radius: 6px;
+        color: #eee;
+        font-size: 14px;
+        transition: 0.2s;
+        border: 1px solid transparent;
+    }
+    nav a:hover{
+        background: #3ba9ff;
+        color: #000;
+        border-color: #000;
+    }
+    .container{
+        max-width: 900px;
+        margin: auto;
+        padding: 20px;
+    }
+    section{
+        margin-bottom: 45px;
+        background: #131a24;
+        padding: 20px;
+        border-left: 4px solid #3ba9ff;
+        border-radius: 5px;
+        display: none; /* hidden by default */
+        animation: fadeIn 0.5s ease;
+    }
+    section.active{
+        display: block;
+    }
+    h2{
+        color: #3ba9ff;
+        margin-top: 0;
+        text-shadow: 0 0 5px #3ba9ff;
+    }
+    ul{
+        margin-left: 20px;
+    }
+    @keyframes fadeIn {
+        from{ opacity: 0; }
+        to{ opacity: 1; }
+    }
+    footer{
+        text-align: center;
+        padding: 20px;
+        background: #10151d;
+        color: #aaa;
+        border-top: 2px solid #2c3950;
+        margin-top: 20px;
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Research Proposal</h1>
+    <p>Gaming Item Trading: Building Trust in a Digital Economy</p>
+</header>
+
+<nav>
+    <a onclick="showSection('intro')">Introduction</a>
+    <a onclick="showSection('background')">Background</a>
+    <a onclick="showSection('problem')">Problem</a>
+    <a onclick="showSection('objectives')">Objectives</a>
+    <a onclick="showSection('hypothesis')">Hypothesis</a>
+    <a onclick="showSection('scope')">Scope</a>
+    <a onclick="showSection('significance')">Significance</a>
+    <a onclick="showSection('literature')">Literature</a>
+    <a onclick="showSection('methodology')">Methodology</a>
+    <a onclick="showSection('analysis')">Data Analysis</a>
+    <a onclick="showSection('expected')">Expected Results</a>
+    <a onclick="showSection('conclusion')">Conclusion</a>
+</nav>
+
+<div class="container">
+
+<section id="intro" class="active">
+    <h2>1. Introduction</h2>
+    <p>
+        The rapid growth of online gaming has created a new digital marketplace where virtual items—such as skins, characters, weapons, or in-game currency—are traded, sold, and bought by millions of players. These economies generate billions of dollars globally.
+    </p>
+    <p>
+        Players no longer play only for entertainment; many treat in-game items as investments or business opportunities. However, because trading happens between anonymous users, trust becomes a major issue. Fraud, fake sellers, and unsafe payment channels destroy confidence in trading.
+    </p>
+    <p>
+        This research aims to understand how trust is built, protected, and strengthened in gaming item trading—especially among young gamers.
+    </p>
+</section>
+
+<section id="background">
+    <h2>2. Background of the Study</h2>
+    <p>
+        A decade ago, game items only stayed inside the game. Today, digital items have real-world value. Platforms like Steam, Facebook Marketplace, and Discord allow players to exchange items for real money.
+    </p>
+    <p>
+        However, scammers take advantage of digital trading because items have no physical form. Some common scams include:
+    </p>
+    <ul>
+        <li>Fake proof of payment</li>
+        <li>Dummy accounts</li>
+        <li>Selling stolen or duplicated items</li>
+        <li>Non-delivery after payment</li>
+        <li>Chargeback scams</li>
+    </ul>
+    <p>
+        Despite this, players continue trading because trust systems exist: moderators, ID verification, escrow, ratings, screenshots, and transaction history. This study will examine these methods and propose a safer model.
+    </p>
+</section>
+
+<section id="problem">
+    <h2>3. Statement of the Problem</h2>
+    <ul>
+        <li>How do players build trust when trading gaming items?</li>
+        <li>What are the most common scams?</li>
+        <li>Which methods increase security and confidence?</li>
+        <li>How can a safer trading system be designed for students?</li>
+    </ul>
+</section>
+
+<section id="objectives">
+    <h2>4. Objectives / Goals of the Study</h2>
+    <p><b>General Objective:</b> To analyze how trust is developed and maintained in gaming item trading.</p>
+    <b>Specific Objectives:</b>
+    <ul>
+        <li>Identify the most common scams and risks.</li>
+        <li>Determine trust-building behaviors among traders.</li>
+        <li>Measure user confidence in different platforms.</li>
+        <li>Propose a secure trading model that protects both parties.</li>
+    </ul>
+</section>
+
+<section id="hypothesis">
+    <h2>5. Hypothesis</h2>
+    <ul>
+        <li><b>H1:</b> Trust increases when platforms provide identity verification, user ratings, and transaction history.</li>
+        <li><b>H0:</b> Trust does not significantly improve even with security systems.</li>
+    </ul>
+</section>
+
+<section id="scope">
+    <h2>6. Scope and Delimitation</h2>
+    <ul>
+        <li>Focuses on students and gamers ages 13–25</li>
+        <li>Focus on trading items, skins, currency, and accounts</li>
+        <li>Games: MLBB, CODM, PUBG, Valorant, Genshin, Dota 2</li>
+        <li>Platforms: Facebook, Discord, Steam, GCash, PayPal</li>
+    </ul>
+    <p><b>Not included:</b> Illegal hacking, underground markets, crypto-based trading.</p>
+</section>
+
+<section id="significance">
+    <h2>7. Significance of the Study</h2>
+    <ul>
+        <li><b>Gamers:</b> Learn safe trading and avoid scams.</li>
+        <li><b>Developers:</b> Improve verification and security systems.</li>
+        <li><b>Schools/Parents:</b> Understand online spending behavior.</li>
+        <li><b>Researchers:</b> Basis for future studies.</li>
+    </ul>
+</section>
+
+<section id="literature">
+    <h2>8. Review of Related Literature</h2>
+    <ul>
+        <li>Digital economies continue to grow because players assign real value to virtual goods.</li>
+        <li>Trust is the most important factor in digital transactions.</li>
+        <li>Platforms with ratings, verification, and secure payment show fewer scams.</li>
+        <li>Social media trading is riskier due to anonymity.</li>
+    </ul>
+</section>
+
+<section id="methodology">
+    <h2>9. Methodology</h2>
+    <p><b>Research Design:</b> Descriptive & quantitative</p>
+    <p><b>Respondents:</b> 50–100 gamers ages 13–25</p>
+    <p><b>Tools:</b> Google Forms, Messenger, Discord interviews</p>
+    <p><b>Data:</b> Trading frequency, scam experience, trust factors</p>
+</section>
+
+<section id="analysis">
+    <h2>10. Data Analysis Plan</h2>
+    <ul>
+        <li>Percentage and frequency distribution</li>
+        <li>Common scam ranking</li>
+        <li>Trust factor comparison</li>
+        <li>Propose a safe trading system</li>
+    </ul>
+</section>
+
+<section id="expected">
+    <h2>11. Expected Results</h2>
+    <ul>
+        <li>Players trust platforms with verification and secure payment.</li>
+        <li>Users avoid anonymous or unverified sellers.</li>
+        <li>A safer trading model will reduce scam cases.</li>
+    </ul>
+</section>
+
+<section id="conclusion">
+    <h2>12. Conclusion</h2>
+    <p>
+        Digital item trading is a real online economy. Players spend real money and therefore need real protection. Trust is the foundation of digital commerce.
+    </p>
+    <p>
+        Better verification, safer payments, and transparent transaction history can protect young traders from fraud and strengthen the digital marketplace.
+    </p>
+</section>
+
+</div>
+
+<footer>
+    Research Proposal © 2025 | Prepared for Academic Purposes
+</footer>
+
+<script>
+function showSection(sectionID){
+    const sections = document.querySelectorAll("section");
+    sections.forEach(s => s.classList.remove("active"));
+    document.getElementById(sectionID).classList.add("active");
+}
+</script>
+
+</body>
+</html>
